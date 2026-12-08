@@ -1,0 +1,16 @@
+{
+  "name": "scratch-2026-12-08-094bda",
+  "version": "1.0.0",
+  "description": "API REST con Node.js y Express para administrar el inventario de un aventurero.",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
